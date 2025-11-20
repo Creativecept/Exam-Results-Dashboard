@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Exam Results Dashboard</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <!-- Header -->
+      <div class="header">
+        <div class="header-icon">🎓</div>
+        <div class="header-text">
+          <h1>Exam Results Dashboard</h1>
+          <div class="subtitle">Academic Year 2024-2025 • Semester 1</div>
+        </div>
+      </div>
+
+      <!-- Student Header -->
+      <div class="card student-header">
+        <div class="content">
+          <div class="avatar">AS</div>
+          <div class="student-info">
+            <h2>Alex Sanders</h2>
+            <div class="info-grid">
+              <div class="info-item">
+                <div class="info-icon"></div>
+                <span>Student ID: 2024-CS-1847</span>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"></div>
+                <span>alex.sanders@university.edu</span>
+              </div>
+              <div class="info-item">
+                <div class="info-icon"></div>
+                <span>Class of 2026</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Performance Overview -->
+      <div class="section-header">
+        <h3>Performance Overview</h3>
+        <span class="badge badge-success">Above Average</span>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card amber">
+          <div class="stat-icon amber">🏆</div>
+          <div class="stat-value">3.68</div>
+          <div class="stat-label">Overall GPA</div>
+          <div class="stat-subtitle">Out of 4.0</div>
+        </div>
+
+        <div class="stat-card indigo">
+          <div class="stat-icon indigo">🏅</div>
+          <div class="stat-value">18</div>
+          <div class="stat-label">Total Credits</div>
+          <div class="stat-subtitle">Credits Earned</div>
+        </div>
+
+        <div class="stat-card purple">
+          <div class="stat-icon purple">🎯</div>
+          <div class="stat-value">85.3%</div>
+          <div class="stat-label">Average Score</div>
+          <div class="stat-subtitle">Across all subjects</div>
+        </div>
+
+        <div class="stat-card emerald">
+          <div class="stat-icon emerald">📈</div>
+          <div class="stat-value">12th</div>
+          <div class="stat-label">Class Rank</div>
+          <div class="stat-subtitle">Out of 156 students</div>
+        </div>
+      </div>
+
+      <div class="card metrics-card">
+        <div class="metrics-grid">
+          <div class="metric-item">
+            <div class="label">Subjects Passed</div>
+            <div>
+              <span class="value">6</span>
+              <span class="subtext"> / 6 subjects</span>
+            </div>
+          </div>
+          <div class="metric-item">
+            <div class="label">Highest Grade</div>
+            <div>
+              <span class="value">A+</span>
+              <span class="subtext"> Data Structures</span>
+            </div>
+          </div>
+          <div class="metric-item">
+            <div class="label">Attendance Rate</div>
+            <div>
+              <span class="value">94%</span>
+              <span class="subtext"> Excellent</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Subject Overview -->
+      <h3>Subject Overview</h3>
+
+      <div class="subjects-grid">
+        <div class="subject-card blue">
+          <div class="subject-header">
+            <div class="subject-icon blue">💾</div>
+            <span class="badge badge-grade-a">A+</span>
+          </div>
+          <div class="subject-name">Data Structures & Algorithms</div>
+          <div class="subject-code">CS-301</div>
+          <div class="subject-stats">
+            <div class="subject-stat">
+              <div class="label">Score</div>
+              <div class="value">94%</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Credits</div>
+              <div class="value">4</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Status</div>
+              <div class="value" style="font-size: 0.875rem">Excellent</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subject-card purple">
+          <div class="subject-header">
+            <div class="subject-icon purple">🌐</div>
+            <span class="badge badge-grade-a">A</span>
+          </div>
+          <div class="subject-name">Web Development</div>
+          <div class="subject-code">CS-285</div>
+          <div class="subject-stats">
+            <div class="subject-stat">
+              <div class="label">Score</div>
+              <div class="value">89%</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Credits</div>
+              <div class="value">3</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Status</div>
+              <div class="value" style="font-size: 0.875rem">Very Good</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subject-card emerald">
+          <div class="subject-header">
+            <div class="subject-icon emerald">💻</div>
+            <span class="badge badge-grade-a">A-</span>
+          </div>
+          <div class="subject-name">Object-Oriented Programming</div>
+          <div class="subject-code">CS-250</div>
+          <div class="subject-stats">
+            <div class="subject-stat">
+              <div class="label">Score</div>
+              <div class="value">87%</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Credits</div>
+              <div class="value">3</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Status</div>
+              <div class="value" style="font-size: 0.875rem">Very Good</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subject-card indigo">
+          <div class="subject-header">
+            <div class="subject-icon indigo">🖥️</div>
+            <span class="badge badge-grade-b">B+</span>
+          </div>
+          <div class="subject-name">Computer Architecture</div>
+          <div class="subject-code">CS-310</div>
+          <div class="subject-stats">
+            <div class="subject-stat">
+              <div class="label">Score</div>
+              <div class="value">82%</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Credits</div>
+              <div class="value">3</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Status</div>
+              <div class="value" style="font-size: 0.875rem">Good</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subject-card amber">
+          <div class="subject-header">
+            <div class="subject-icon amber">🔢</div>
+            <span class="badge badge-grade-b">B+</span>
+          </div>
+          <div class="subject-name">Discrete Mathematics</div>
+          <div class="subject-code">MATH-220</div>
+          <div class="subject-stats">
+            <div class="subject-stat">
+              <div class="label">Score</div>
+              <div class="value">81%</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Credits</div>
+              <div class="value">3</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Status</div>
+              <div class="value" style="font-size: 0.875rem">Good</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="subject-card rose">
+          <div class="subject-header">
+            <div class="subject-icon rose">📝</div>
+            <span class="badge badge-grade-b">B</span>
+          </div>
+          <div class="subject-name">Technical Writing</div>
+          <div class="subject-code">ENG-215</div>
+          <div class="subject-stats">
+            <div class="subject-stat">
+              <div class="label">Score</div>
+              <div class="value">79%</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Credits</div>
+              <div class="value">2</div>
+            </div>
+            <div class="subject-stat">
+              <div class="label">Status</div>
+              <div class="value" style="font-size: 0.875rem">Good</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Detailed Grade Breakdown -->
+      <h3>Detailed Grade Breakdown</h3>
+
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Subject</th>
+              <th>Code</th>
+              <th class="center">Assignments</th>
+              <th class="center">Midterm</th>
+              <th class="center">Final</th>
+              <th class="center">Participation</th>
+              <th class="center">Overall</th>
+              <th class="center">Grade</th>
+              <th class="center">Credits</th>
+              <th class="center">GP</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="subject-name-cell">Data Structures & Algorithms</td>
+              <td class="subject-code-cell">CS-301</td>
+              <td class="center score-green">92%</td>
+              <td class="center score-green">95%</td>
+              <td class="center score-green">96%</td>
+              <td class="center score-green">90%</td>
+              <td class="center">
+                <div class="progress-wrapper">
+                  <span class="score-green">94%</span>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 94%"></div>
+                  </div>
+                </div>
+              </td>
+              <td class="center">
+                <span class="badge badge-grade-a">A+</span>
+              </td>
+              <td class="center">4</td>
+              <td class="center">4.0</td>
+            </tr>
+            <tr>
+              <td class="subject-name-cell">Web Development</td>
+              <td class="subject-code-cell">CS-285</td>
+              <td class="center score-blue">88%</td>
+              <td class="center score-green">90%</td>
+              <td class="center score-blue">89%</td>
+              <td class="center score-green">92%</td>
+              <td class="center">
+                <div class="progress-wrapper">
+                  <span class="score-blue">89%</span>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 89%"></div>
+                  </div>
+                </div>
+              </td>
+              <td class="center">
+                <span class="badge badge-grade-a">A</span>
+              </td>
+              <td class="center">3</td>
+              <td class="center">4.0</td>
+            </tr>
+            <tr>
+              <td class="subject-name-cell">Object-Oriented Programming</td>
+              <td class="subject-code-cell">CS-250</td>
+              <td class="center score-blue">85%</td>
+              <td class="center score-blue">88%</td>
+              <td class="center score-blue">89%</td>
+              <td class="center score-blue">86%</td>
+              <td class="center">
+                <div class="progress-wrapper">
+                  <span class="score-blue">87%</span>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 87%"></div>
+                  </div>
+                </div>
+              </td>
+              <td class="center">
+                <span class="badge badge-grade-a">A-</span>
+              </td>
+              <td class="center">3</td>
+              <td class="center">3.7</td>
+            </tr>
+            <tr>
+              <td class="subject-name-cell">Computer Architecture</td>
+              <td class="subject-code-cell">CS-310</td>
+              <td class="center score-blue">80%</td>
+              <td class="center score-blue">84%</td>
+              <td class="center score-blue">83%</td>
+              <td class="center score-amber">78%</td>
+              <td class="center">
+                <div class="progress-wrapper">
+                  <span class="score-blue">82%</span>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 82%"></div>
+                  </div>
+                </div>
+              </td>
+              <td class="center">
+                <span class="badge badge-grade-b">B+</span>
+              </td>
+              <td class="center">3</td>
+              <td class="center">3.3</td>
+            </tr>
+            <tr>
+              <td class="subject-name-cell">Discrete Mathematics</td>
+              <td class="subject-code-cell">MATH-220</td>
+              <td class="center score-amber">78%</td>
+              <td class="center score-blue">82%</td>
+              <td class="center score-blue">84%</td>
+              <td class="center score-blue">80%</td>
+              <td class="center">
+                <div class="progress-wrapper">
+                  <span class="score-blue">81%</span>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 81%"></div>
+                  </div>
+                </div>
+              </td>
+              <td class="center">
+                <span class="badge badge-grade-b">B+</span>
+              </td>
+              <td class="center">3</td>
+              <td class="center">3.3</td>
+            </tr>
+            <tr>
+              <td class="subject-name-cell">Technical Writing</td>
+              <td class="subject-code-cell">ENG-215</td>
+              <td class="center score-blue">80%</td>
+              <td class="center score-amber">77%</td>
+              <td class="center score-amber">79%</td>
+              <td class="center score-blue">82%</td>
+              <td class="center">
+                <div class="progress-wrapper">
+                  <span class="score-amber">79%</span>
+                  <div class="progress-bar">
+                    <div class="progress-fill" style="width: 79%"></div>
+                  </div>
+                </div>
+              </td>
+              <td class="center">
+                <span class="badge badge-grade-b">B</span>
+              </td>
+              <td class="center">2</td>
+              <td class="center">3.0</td>
+            </tr>
+            <tr class="total-row">
+              <td colspan="6">Total / Weighted Average</td>
+              <td class="center">85.3%</td>
+              <td class="center">
+                <span class="badge badge-gpa">GPA</span>
+              </td>
+              <td class="center">18</td>
+              <td class="center">3.68</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Grading Scale Reference -->
+      <div class="card grading-scale">
+        <h3>Grading Scale Reference</h3>
+        <div class="scale-grid">
+          <div class="scale-item">
+            <span class="badge badge-grade-a">A+</span>
+            <span class="text">93-100 (4.0)</span>
+          </div>
+          <div class="scale-item">
+            <span class="badge badge-grade-a">A</span>
+            <span class="text">90-92 (4.0)</span>
+          </div>
+          <div class="scale-item">
+            <span class="badge badge-grade-a">A-</span>
+            <span class="text">87-89 (3.7)</span>
+          </div>
+          <div class="scale-item">
+            <span class="badge badge-grade-b">B+</span>
+            <span class="text">83-86 (3.3)</span>
+          </div>
+          <div class="scale-item">
+            <span class="badge badge-grade-b">B</span>
+            <span class="text">80-82 (3.0)</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
